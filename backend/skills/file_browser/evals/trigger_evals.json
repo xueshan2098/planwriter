@@ -1,0 +1,42 @@
+[
+  {
+    "query": "列出D:\\油气企业技术资料库\\daily-note目录下的所有文件。",
+    "should_trigger": true
+  },
+  {
+    "query": "查看D:\\油气企业技术资料库\\daily-note\\example.md文件的内容。",
+    "should_trigger": true
+  },
+  {
+    "query": "浏览D:\\油气企业技术资料库\\daily-note目录。",
+    "should_trigger": true
+  },
+  {
+    "query": "显示D:\\油气企业技术资料库\\daily-note中的所有.md文件。",
+    "should_trigger": true
+  },
+  {
+    "query": "读取D:\\油气企业技术资料库\\daily-note\\example.md。",
+    "should_trigger": true
+  },
+  {
+    "query": "列出当前目录下的所有文件。",
+    "should_trigger": false
+  },
+  {
+    "query": "查看C:\\Users\\User\\Documents\\example.txt文件的内容。",
+    "should_trigger": false
+  },
+  {
+    "query": "浏览我的文档。",
+    "should_trigger": false
+  },
+  {
+    "query": "显示桌面上的所有文件。",
+    "should_trigger": false
+  },
+  {
+    "query": "读取D:\\其他目录\\example.md。",
+    "should_trigger": false
+  }
+]

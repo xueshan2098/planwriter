@@ -1,0 +1,45 @@
+# ── Dependencies ──
+node_modules/
+__pycache__/
+*.pyc
+*.pyo
+
+# ── Environment & Secrets ──
+.env
+.env.local
+.env.*.local
+
+# ── Build output ──
+.vite/
+dist/
+
+# ── Runtime data (generated at runtime) ──
+data/
+*.db
+*.sqlite3
+
+# ── Python ──
+*.egg-info/
+.eggs/
+.pytest_cache/
+*.egg
+venv/
+.venv/
+
+# ── IDE / Editor ──
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# ── OS ──
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ── TypeScript ──
+*.tsbuildinfo
+
+# ── Outputs ──
+backend/data/outputs/
